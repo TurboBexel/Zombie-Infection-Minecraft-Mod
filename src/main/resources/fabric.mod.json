@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "zinfect",
+  "version": "${version}",
+  "name": "Zombie Infection",
+  "description": "Survive 10 minutes against zombie bots with 30 guns. Win matches to earn stars and unlock better guns.",
+  "authors": ["You"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.zinfect.ZInfect"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
